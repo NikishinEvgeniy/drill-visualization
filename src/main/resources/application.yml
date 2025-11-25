@@ -1,1 +1,7 @@
-spring.application.name=drill-visualization
+spring:
+  application:
+    name: drill-visualization
+socket:
+  io:
+    server:
+      port: 8081
